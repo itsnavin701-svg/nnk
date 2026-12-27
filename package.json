@@ -1,0 +1,22 @@
+{
+  "name": "viralclip",
+  "version": "1.0.0",
+  "description": "VIRALCLIP - YouTube Long-Form to Shorts Clipping App",
+  "workspaces": ["client", "server"],
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && cd client && npm install && cd server && npm install",
+    "build": "cd client && npm run build",
+    "dev": "concurrently \"cd server && node index.js\" \"cd client && npm run dev\"",
+    "start": "cd server && node index.js"
+  },
+  "dependencies": {
+    "concurrently": "^8.0.0",
+    "body-parser": "^2.4.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongodb": "^8.0.0",
+    "uuid": "^14.0.3"
+  }
+}
